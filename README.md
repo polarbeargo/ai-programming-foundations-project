@@ -18,9 +18,17 @@ The project uses the [UCI Iris dataset](https://archive.ics.uci.edu/dataset/53/i
 
 ## How to Run the Project
 
-From the repository root, create and activate a Python virtual environment (Python 3.11 or newer is recommended):
+Clone the repository and enter its root directory:
 
 ```bash
+git clone https://github.com/polarbeargo/ai-programming-foundations-project.git
+cd ai-programming-foundations-project
+```
+
+From the repository root, create and activate a Python virtual environment. The pinned dependencies were generated and tested with Python 3.13.5 on macOS:
+
+```bash
+
 python3 -m venv .venv
 source .venv/bin/activate
 ```
@@ -32,6 +40,8 @@ On Windows, activate it with `.venv\Scripts\activate` instead.
 ```bash
 python -m pip install -r requirements.txt
 ```
+
+The file was generated with `pip freeze` from a clean environment after running the notebook. It pins the notebook libraries, Jupyter, and their installed dependencies. It does not contain package hashes, and dependencies can vary by Python version and platform.
 
 ### Open and run the notebook
 
